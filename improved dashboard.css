@@ -1,0 +1,264 @@
+/* =====================
+   GLOBAL RESET + THEME
+===================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* =====================
+   PAGE BACKGROUND
+===================== */
+body {
+  background:
+    radial-gradient(circle at top left, #6a7bff33, transparent 40%),
+    radial-gradient(circle at bottom right, #3ccf9133, transparent 40%),
+    #f3f5fb;
+  padding: 40px;
+  color: #1c1f35;
+}
+
+/* =====================
+   MAIN APP CONTAINER
+===================== */
+.app {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 60px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.12);
+  margin-bottom: 60px;
+}
+
+/* =====================
+   HEADER
+===================== */
+h1 {
+  text-align: center;
+  font-size: 2.4rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 40px;
+}
+
+/* =====================
+   INPUT SECTION
+===================== */
+.inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.input-group {
+  background: #f8f9ff;
+  padding: 24px;
+  border-radius: 18px;
+}
+
+.input-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid #e0e3ff;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.input-group input:focus {
+  border-color: #4f7cff;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,.15);
+}
+
+.income-btn {
+  background: linear-gradient(135deg, #4f7cff, #6a8dff);
+}
+
+.expense-btn {
+  background: linear-gradient(135deg, #ff5a5a, #ff8080);
+}
+
+/* =====================
+   SUMMARY CARDS
+===================== */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+.card {
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card p {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.card span {
+  font-size: 0.85rem;
+  color: #7a7f9a;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+}
+
+.card.income {
+  background: #eef2ff;
+  color: #4f7cff;
+}
+
+.card.expense {
+  background: #fff0f0;
+  color: #ff5a5a;
+}
+
+.card.balance {
+  background: #edfff6;
+  color: #3ccf91;
+}
+
+/* =====================
+   RECORDS / TABLES
+===================== */
+.records {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.table {
+  background: #f9faff;
+  padding: 24px;
+  border-radius: 18px;
+}
+
+.table h2 {
+  margin-bottom: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-size: 0.8rem;
+  color: #7a7f9a;
+  padding-bottom: 10px;
+}
+
+td {
+  padding: 12px 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #e6e8ff;
+}
+
+.edit {
+  background: #4f7cff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+/* =====================
+   ANALYTICS
+===================== */
+.analytics {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 50px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.12);
+}
+
+.analytics h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.chart-box {
+  background: #f9faff;
+  padding: 24px;
+  border-radius: 18px;
+}
+
+.chart-box h3 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  .app, .analytics {
+    padding: 30px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .courses-wrapper {
+    gap: 12px;
+  }
+
+  .courses {
+    padding: 40px 20px;
+  }
+}

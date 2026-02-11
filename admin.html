@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-cont">
+            <img class="logo" src="imges/Pic4.png" alt="logo">
+            <span>Budget Tracker</span>
+        </div>
+
+        <div class="profile">
+            <div class="user-name">Admin: Zakaria</div>
+            <button class="logout">Logout</button>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <header>
+                <h1>Admin Dashboard</h1>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="card total-users-card">
+                    <h3>Total Users</h3>
+                    <div class="user-count">1,245</div>
+                   
+                </div>
+
+                <div class="card announcement-card">
+                    <h3>Global Announcement</h3>
+                    <input type="text" placeholder="Type message to all users...">
+                    <button class="btn-publish">SEND NOTIFICATION</button>
+                </div>
+
+                <div class="card manage-card">
+                    <h3>Manage Users</h3>
+                    <div class="add-user-box">
+                        <input type="text" id="uInput" placeholder="New user name">
+                        <button class="btn-add" onclick="addUser()">ADD</button>
+                    </div>
+                    <ul class="user-list" id="uList">
+                        <li>John Doe <button class="btn-del" onclick="this.parentElement.remove()">DELETE</button></li>
+                        <li>Jane Smith <button class="btn-del" onclick="this.parentElement.remove()">DELETE</button></li>
+                        <li>Mike Ross <button class="btn-del" onclick="this.parentElement.remove()">DELETE</button></li>
+                    </ul>
+                </div>
+
+                <div class="card complaint-card">
+                    <h3>Messages & Complaints</h3>
+                    <div class="complaint-list" id="msgList">
+                        <div class="complaint-item">
+                            <div class="complaint-header">
+                                <span class="complaint-user">Sarah Connor</span>
+                                <span class="complaint-tag">URGENT</span>
+                            </div>
+                            <div class="complaint-text">The "Add Expense" button is not working.</div>
+                            <button class="btn-resolve" onclick="this.parentElement.remove()">MARK AS RESOLVED</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function addUser() {
+            const input = document.getElementById('uInput');
+            const list = document.getElementById('uList');
+            if (input.value.trim() === "") return;
+
+            const li = document.createElement('li');
+            li.innerHTML = `${input.value} <button class="btn-del" onclick="this.parentElement.remove()">DELETE</button>`;
+            list.appendChild(li);
+            input.value = "";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Budget App</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  
+  
+</head>
+<body>
+   <nav class="navbar">
+
+    <div class="logo-cont">
+        <img class="logo" src="/imges/Pic4.png" alt="logo">
+        <span>Budget tracker</span>
+    </div>
+
+        <div class="profile">
+          <div class="user-name">User : Zakaria</div>
+        <button class="logout">Logout</button>
+        </div>
+        
+        
+        
+   
+   </nav> <!--end of nav-->
+   <!-- end nabbar self note the dont forget to add the logo and
+     dont use the landing page css make a new one in the dash.css  also copy and pate footer the same in landing page -->
+
+  <main class="main" >
+
+<div class="app">
+
+    <h1>Budget App</h1>
+
+    <!-- Input Section -->
+    <div class="inputs">
+      <div class="input-group">
+        <label>Income</label>
+        <input type="text" placeholder="Income description">
+        <input type="number" placeholder="Amount">
+        <button class="btn income-btn">Add Income</button>
+      </div>
+
+      <div class="input-group">
+        <label>Expense</label>
+        <input type="text" placeholder="Category">
+        <input type="number" placeholder="Amount">
+        <button class="btn expense-btn">Add Expense</button>
+      </div>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="summary">
+      <div class="card income">
+        <p>$300</p>
+        <span>Total Income</span>
+      </div>
+
+      <div class="card expense">
+        <p>$100</p>
+        <span>Total Expense</span>
+      </div>
+
+      <div class="card balance">
+        <p>$200</p>
+        <span>Balance</span>
+      </div>
+    </div>
+
+    <!-- Records -->
+    <div class="records">
+
+      <div class="table">
+        <h2>Income Records</h2>
+        <table>
+          <tr>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Action</th>
+          </tr>
+        </table>
+      </div>
+
+      <div class="table">
+        <h2>Expense Records</h2>
+        <table>
+          <tr>
+            <th>Category  </th>
+            <th>Amount </th>
+            <th>Action</th>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Analytics Section -->
+  <div class="analytics">
+
+    <h2>Analytics</h2>
+
+    <div class="charts">
+
+      <div class="chart-box">
+        <h3>Expense Breakdown</h3>
+        <canvas width="200px"  id="expensePie" ></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h3>Income vs Expenses</h3>
+        <canvas id="incomeExpenseBar"></canvas>
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+   <section class="courses">
+
+   <h2 class="section-title">Financial Literacy</h2>
+    <p class="section-subtitle">Curated resources to master your wealth</p>
+
+     <div class="books">
+      <button class="arrow left">&#8592;</button>
+
+    <div class="slider">
+      <div class="img-card"><a href="https://files.addictbooks.com/wp-content/uploads/2023/02/Your-Money-or-Your-Life.pdf"><img src="/imges/img1.jpg" alt=""></a></div>
+      <div class="img-card"><a href="https://icrrd.com/public/media/16-05-2021-070111The-Richest-Man-in-Babylon.pdf"><img src="/imges/img2.jpg" alt=""></a></div>
+      <div class="img-card"><a href="https://cdn.bookey.app/files/pdf/book/en/financial-freedom.pdf"><img src="/imges/img3.jpg" alt=""></a></div>
+      <div class="img-card"><a href="https://finance.uonbi.ac.ke/sites/finance.uonbi.ac.ke/files/The%20Total%20Money%20Makeover%20-%20Dave%20Ramsey.pdf"><img src="/imges/img4.jpg" alt=""></a></div>
+      <div class="img-card"><a href="https://planetone.online/downloads/others/books/The_Psychology_of_Money.pdf"><img src="/imges/img5.jpg" alt=""></a></div>
+      <div class="img-card"><a href="https://dn721905.ca.archive.org/0/items/rich-dad-poor-dad_bongotweet/rich-dad-poor-dad.pdf"><img src="/imges/img6.jpg" alt=""></a></div>
+      <div class="img-card"><a href="https://cdn.bookey.app/files/pdf/book/en/the-simple-path-to-wealth.pdf"><img src="/imges/img7.jpg" alt=""></a></div>
+      <div class="img-card"><a href="http://fop86.com/The%20Millionaire%20Next%20Door/The%20Millionaire%20Next%20Door.pdf"><img src="/imges/img8.jpg" alt=""></a></div>
+      
+     
+    </div>
+
+     <button class="arrow right">&#8594;</button>
+
+     </div>
+
+
+    <section class="tutorials">
+  <h2 class="section-title">Expert Guidance</h2>
+
+  <div class="gallery">
+  <div class="track">
+    <!-- ORIGINAL SET -->
+    <iframe src="https://www.youtube.com/embed/-gloUoFWNaY" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/iIt_MzyKaac" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/ICSSOXZx7LI" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/0wi6b3wWwnw" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/76Lebp03Ko4" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/itJlddSwFHU" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/C8Z0Q3E_RgU" allowfullscreen></iframe>
+
+    <!-- DUPLICATE SET (for infinite loop) -->
+    <iframe src="https://www.youtube.com/embed/-gloUoFWNaY" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/iIt_MzyKaac" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/ICSSOXZx7LI" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/0wi6b3wWwnw" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/76Lebp03Ko4" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/itJlddSwFHU" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/C8Z0Q3E_RgU" allowfullscreen></iframe>
+  </div>
+</div>
+
+
+
+</section>
+   </section>
+
+  </main>
+
+
+  <!-- self note agin this footer is the same as landing page same goes on css -->
+   <footer class="site-footer">
+  <div class="footer-container">
+    <nav class="footer-nav">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Contact</a>
+      <a href="#">About</a>
+    </nav>
+    <p class="footer-copy">© 2026 Budget Tracker</p>
+  </div>
+</footer>
+
+
+   
+    <!-- ai by Chatbase u go only 50 trys rember me --> 
+
+    
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="oEJoNl-8BYULYOMKVWI-0";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js.js"></script>
+  
+
+  
+
+
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.navbar{
+    position: absolute;
+    height: 70px;
+    width:100%;
+    display: flex;
+   
+   justify-content: space-between;
+   padding: 0 40px;
+   
+
+}
+.logo-cont{
+  display: flex;
+}
+.logo{
+    width:35px; height:35px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.logo-cont span {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.nav-links{
+    width:700px;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px 0px;
+    list-style: none;
+   
+}
+.nav-links li {
+    height: 70px;
+   
+}
+
+.nav-links a {
+  height: 70px;
+  padding: 10px 30px; /* horizontal spacing */
+  border-radius: 9px;
+  line-height: 70px;
+  text-decoration: none;
+   color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.7s;
+}
+
+.nav-links a:hover  {
+  color:#2900e1 ;
+ 
+}
+
+.Login:hover{ border: 1px solid #fff ;
+ 
+}
+.Login::after{
+  display: inline-block;
+content: " ";
+margin-left: 20px;
+width:10px; height: 10px;
+border-radius: 100%;
+background-color: #110ed2;
+}
+
+
+body {
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT */
+.form-section {
+  width: 45%;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+label {
+  font-size: 14px;
+  color: #555;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.5;
+}
+
+button {
+  background: #3f7cf7;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  color: #999;
+  font-size: 14px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.social {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.signin {
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.signin a {
+  color: #3f7cf7;
+  text-decoration: none;
+}
+
+/* RIGHT */
+.image-section {
+  width: 55%;
+  background-image: url("/imges/singup-cool.png");
+  background-size: cover;
+  background-position: center;
+}
